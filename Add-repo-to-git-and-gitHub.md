@@ -1,5 +1,7 @@
 ## GIT GITHUB 
 
+git init  
+
 rm -rf .git 
 
 git init  
